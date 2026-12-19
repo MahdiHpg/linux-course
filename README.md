@@ -2,6 +2,8 @@
 
 # 🐧 دوره صفر تا صد لینوکس — از نصب و دسکتاپ تا ترمینال و اسکریپت‌نویسی حرفه‌ای
 
+> **تنظیم و گردآوری:** [مهدی حیدرپور](https://mahdi-hp.ir/)
+
 <div align="center">
 
 [![AI Generated](https://img.shields.io/badge/Generated%20by-GLM--5.3--Flash-blue?style=for-the-badge&logo=openai&logoColor=white)](#)
